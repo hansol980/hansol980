@@ -38,6 +38,8 @@ Undergraduate researcher at Hansung University, working on privacy in federated 
 ## Blog Posts
 
 - [Paper Review] PPO: Proximal Policy Optimization Algorithms, [Post](https://hansol980.tistory.com/1) / 2026.11
+- [Paper Review] DPO: Your Language Model is Secretly a Reward Model, [Post](https://hansol980.tistory.com/2) / 2026.12
+- [Paper Review] NPO: Negative Preference Optimization, [Post](https://hansol980.tistory.com/3) / 2026.12
 
 ## Publications
 
